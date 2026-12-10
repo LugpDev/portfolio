@@ -1,69 +1,30 @@
-# Personal Portfolio
+# Luis Cervantes — Portfolio
 
-This is my personal portfolio project built using Astro, React, and Tailwind CSS. It showcases various projects, skills, and contact information.
+Bilingual (EN/ES) personal portfolio showcasing my projects, skills and education.
 
-## Table of Contents
+**🌐 Live:** [work.lugp.dev](https://work.lugp.dev) · [Versión en español](https://work.lugp.dev/es)
 
-- [Installation](#installation)
-- [Commands](#commands)
-- [Project Structure](#project-structure)
-- [Technologies Used](#technologies-used)
-- [Features](#features)
+![Portfolio screenshot](public/images/screenshot.png)
 
-## Installation
+## Tech Stack
 
-To get started with this project, clone the repository and install the dependencies:
+Astro · React · TypeScript · Tailwind CSS
+
+## Run locally
 
 ```sh
 git clone https://github.com/LugpDev/portfolio.git
 cd portfolio
 yarn install
+yarn dev      # http://localhost:3000
 ```
 
-## Commands
+| Command        | Action                            |
+| :------------- | :-------------------------------- |
+| `yarn dev`     | Start dev server                  |
+| `yarn build`   | Type-check and build to `./dist/` |
+| `yarn preview` | Preview the production build      |
 
-All commands are run from the root of the project, from a terminal:
+## Contact
 
-| Command        | Action                                       |
-| :------------- | :------------------------------------------- |
-| `yarn install` | Installs dependencies                        |
-| `yarn dev`     | Starts local dev server at `localhost:3000`  |
-| `yarn build`   | Build your production site to `./dist/`      |
-| `yarn preview` | Preview your build locally, before deploying |
-
-## Project Structure
-
-This project has the following structure:
-
-```text
-/
-├── public/
-│   ├── images/
-├── src/
-│   ├── components/
-│   ├── helpers/
-│   ├── i18n/
-│   ├── layouts/
-│   ├── pages/
-│   │   ├── index.astro
-│   │   └── es/
-│   │       └── index.astro
-│   ├── sections/
-│   ├── styles/
-└── README.md
-```
-
-## Technologies Used
-
-- Astro: Static site generator
-- React: JavaScript library for building user interfaces
-- Tailwind CSS: Utility-first CSS framework
-- TypeScript: Typed superset of JavaScript
-
-## Features
-
-- Multi-language support (English and Spanish)
-- Responsive design
-- Smooth scrolling and animations
-- Project showcase with descriptions and tech stack
-- Contact information with social media links
+[LinkedIn](https://mx.linkedin.com/in/luiscerv) · [GitHub](https://github.com/LugpDev)
