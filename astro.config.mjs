@@ -12,6 +12,5 @@ export default defineConfig({
     plugins: [tailwindcss()],
   },
   integrations: [react()],
-  site: "https://lugpdev.github.io",
-  base: "/portfolio",
+  site: "https://work.lugp.dev",
 });
