@@ -39,7 +39,7 @@ export const ui = {
   es: {
     'metadata.ogImgAlt': 'Captura de pantalla de mi asombroso portafolio.',
 
-    'intro.navigation.about': 'Sobre Mi',
+    'intro.navigation.about': 'Sobre mí',
     'intro.navigation.projects': 'Proyectos',
     'intro.navigation.skillset': 'Habilidades',
     'intro.navigation.education': 'Educación',
