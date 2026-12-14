@@ -3,19 +3,23 @@ import {
   SiJavascript,
   SiHtml5,
   SiCss3,
-  SiSass,
   SiReact,
   SiNextdotjs,
   SiAstro,
   SiTailwindcss,
-  SiBootstrap,
   SiJest,
   SiVercel,
   SiVite,
   SiNetlify,
   SiGit,
   SiPrisma,
+  SiNodedotjs,
+  SiExpress,
+  SiVitest,
+  SiCypress,
+  SiFigma,
 } from 'react-icons/si';
+import { TbSql } from 'react-icons/tb';
 
 import type { Skill } from '@/components/Skillset.astro';
 
@@ -37,8 +41,8 @@ export const languages: Skill[] = [
     icon: SiCss3,
   },
   {
-    name: 'sass',
-    icon: SiSass,
+    name: 'sql',
+    icon: TbSql,
   },
 ];
 
@@ -60,12 +64,24 @@ export const frameworks: Skill[] = [
     icon: SiTailwindcss,
   },
   {
-    name: 'bootstrap',
-    icon: SiBootstrap,
+    name: 'nodejs',
+    icon: SiNodedotjs,
+  },
+  {
+    name: 'express',
+    icon: SiExpress,
   },
   {
     name: 'jest',
     icon: SiJest,
+  },
+  {
+    name: 'vitest',
+    icon: SiVitest,
+  },
+  {
+    name: 'cypress',
+    icon: SiCypress,
   },
 ];
 
@@ -90,5 +106,9 @@ export const tools: Skill[] = [
   {
     name: 'netlify',
     icon: SiNetlify,
+  },
+  {
+    name: 'figma',
+    icon: SiFigma,
   },
 ];
