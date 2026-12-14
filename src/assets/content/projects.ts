@@ -1,7 +1,7 @@
 import type { ImageMetadata } from 'astro';
 
 import flowaterImage from '@images/projects/flowater.jpeg';
-import vasiImage from '@images/projects/vasi.png';
+import vasiImage from '@images/projects/vasi.jpg';
 import pasariImage from '@images/projects/pasari.png';
 import lugpdevImage from '@images/projects/lugpdev.png';
 import nextflixImage from '@images/projects/nextflix.png';
@@ -14,7 +14,7 @@ export interface Project {
     es: Description;
   };
   techStack: string[];
-  url: string;
+  url?: string;
 }
 
 type Description = {
@@ -55,26 +55,22 @@ export const projects: Project[] = [
     description: {
       en: {
         mainText:
-          'I developed an educational quiz platform with AI that automatically generates questions and allows practicing different subjects interactively.',
+          "Educational app that generates AI-powered quizzes and personalized explanations so students can check whether they've mastered a topic. I was the team's only developer; finalist at PrepApps 2024.",
         bullets: [
-          'Complete authentication with NextAuth.js',
-          'Automatic question generation using AI',
-          'OCR with Tesseract.js',
-          'Modular architecture with Server Actions',
-          'Reusable components built with custom hooks',
-          'Complete testing with Jest and Cypress',
+          'Designed the UI in Figma and built the full app with Next.js (App Router) and TypeScript',
+          'Authentication with NextAuth.js and per-user chat history with Prisma and Supabase',
+          'Quiz generation with Vercel AI SDK and OCR with Tesseract.js to upload images and PDFs',
+          'Unit tests with Jest and end-to-end tests with Cypress',
         ],
       },
       es: {
         mainText:
-          'Desarrollé una plataforma educativa de quizzes con IA que genera preguntas automáticamente y permite practicar distintas materias de forma interactiva.',
+          'App educativa que genera quizzes y explicaciones personalizadas con IA para que los estudiantes comprueben si dominan un tema. Fui el único programador del equipo; finalista de PrepApps 2024.',
         bullets: [
-          'Autenticación completa con NextAuth.js',
-          'Generación automática de preguntas usando IA',
-          'OCR con Tesseract.js',
-          'Arquitectura modular con Server Actions',
-          'Componentes reutilizables construidos con custom hooks',
-          'Testing completo con Jest y Cypress',
+          'Diseñé la interfaz en Figma y desarrollé la app completa con Next.js (App Router) y TypeScript',
+          'Autenticación con NextAuth.js e historial de chats por usuario con Prisma y Supabase',
+          'Generación de quizzes con Vercel AI SDK y OCR con Tesseract.js para subir imágenes y PDFs',
+          'Tests unitarios con Jest y end-to-end con Cypress',
         ],
       },
     },
@@ -85,7 +81,6 @@ export const projects: Project[] = [
       'Tailwindcss',
       'Vercel AI SDK',
     ],
-    url: 'https://vasi.vercel.app',
   },
   {
     title: 'Pasari RPI',

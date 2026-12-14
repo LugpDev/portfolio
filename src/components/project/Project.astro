@@ -6,19 +6,27 @@ interface Props extends ProjectType {
   lazy?: boolean;
   index: number;
 }
+
+const { url } = Astro.props;
+const Wrapper = url ? 'a' : 'div';
 ---
 
-<article class='project rounded-[10px] hidden-element z-0'>
+<article
+  class:list={[
+    'project rounded-[10px] hidden-element z-0',
+    { 'project-linked': url },
+  ]}
+>
   <div class='sm:hidden flex flex-col gap-5 sm:flex-row py-5 sm:p-5'>
     <ProjectContent {...Astro.props} />
   </div>
 
-  <a
-    href={Astro.props.url}
-    rel='noreferrer'
-    target='_blank'
+  <Wrapper
+    href={url}
+    rel={url && 'noreferrer'}
+    target={url && '_blank'}
     class='hidden sm:flex gap-5 sm:flex-row py-5 sm:p-5'
   >
     <ProjectContent {...Astro.props} />
-  </a>
+  </Wrapper>
 </article>

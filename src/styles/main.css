@@ -62,11 +62,11 @@ p {
   @apply text-lg font-semibold;
 }
 
-.project-title:hover .rotated-arrow {
+.project-linked .project-title:hover .rotated-arrow {
   opacity: 1;
 }
 
-.project-title:hover {
+.project-linked .project-title:hover {
   @apply text-cyan-300;
 }
 
@@ -103,16 +103,16 @@ p {
 
 /* Media queries */
 @media (min-width: 640px) {
-  .project:hover {
+  .project-linked:hover {
     background-color: rgba(255, 255, 255, 5%);
     transition: 300ms;
   }
 
-  .project:hover .rotated-arrow {
+  .project-linked:hover .rotated-arrow {
     opacity: 1;
   }
 
-  .project:hover h4 {
+  .project-linked:hover h4 {
     @apply text-cyan-300;
   }
 }

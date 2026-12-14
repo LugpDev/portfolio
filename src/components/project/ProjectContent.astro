@@ -22,7 +22,7 @@ const { title, image, description, techStack, url, lazy }: Props = Astro.props;
     <>
       {title}
       <!-- TODO: Improve animation -->
-      <MdOutlineArrowOutward size={20} className='rotated-arrow' />
+      {url && <MdOutlineArrowOutward size={20} className='rotated-arrow' />}
     </>
   </ProjectTitle>
   <p class='mt-[5px]'>

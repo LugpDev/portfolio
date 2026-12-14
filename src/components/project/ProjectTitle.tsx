@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 
 interface Props {
   children: React.ReactNode;
-  url: string;
+  url?: string;
 }
 
 const ProjectTitle: React.FC<Props> = ({ children, url }) => {
@@ -26,7 +26,7 @@ const ProjectTitle: React.FC<Props> = ({ children, url }) => {
     };
   }, []);
 
-  return isMobile ? (
+  return isMobile && url ? (
     <a href={url} rel='noreferrer' target='_blank' className={className}>
       {children}
     </a>
