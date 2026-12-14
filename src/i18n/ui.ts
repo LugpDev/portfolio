@@ -28,7 +28,7 @@ export const ui = {
     'skillset.libraries': 'Libraries',
     'skillset.tools': 'Tools',
 
-    'education.bs.1': 'B.S. in Science and Technology Engineering',
+    'education.bs.1': 'B.S. in Computer Science and Technology Engineering',
     'education.bs.2': '2025 - 2029 (Expected)',
     'education.highschool.1': 'Highschool',
     'education.highschool.2': '2022 - 2025',
