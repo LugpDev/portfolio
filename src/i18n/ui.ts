@@ -17,7 +17,7 @@ export const ui = {
     'intro.languageSwitchAlt': 'England flag',
 
     'about.description':
-      'Frontend Developer specialized in React and TypeScript, with experience building modern web applications using Next.js and Astro. Student of Computer Technologies Engineering at Tecnológico de Monterrey, currently seeking a junior position or internship where I can contribute value and continue growing professionally.',
+      "I'm a Computer Science and Technology Engineering student at Tecnológico de Monterrey and have been developing software since 2023. My strength is frontend with React, Next.js, TypeScript and Tailwind CSS, and I also build backends with Node.js, Express and SQL.",
 
     'projects.bulletsTitle': 'Key Features',
     'projects.imgAlt': 'project screenshot',
@@ -44,7 +44,7 @@ export const ui = {
     'intro.languageSwitchAlt': 'bandera de España',
 
     'about.description':
-      'Desarrollador Frontend especializado en React y TypeScript, con experiencia construyendo aplicaciones web modernas usando Next.js y Astro. Estudiante de Ingeniería en Tecnologías Computacionales en el Tecnológico de Monterrey, actualmente en búsqueda de una posición junior o de prácticas donde pueda aportar valor y seguir creciendo profesionalmente.',
+      'Soy estudiante de Ingeniería en Tecnologías Computacionales en el Tecnológico de Monterrey y desarrollador de software desde 2023. Mi fuerte es el frontend con React, Next.js, TypeScript y Tailwind CSS, y también construyo backends con Node.js, Express y SQL.',
 
     'projects.bulletsTitle': 'Características Principales',
     'projects.imgAlt': 'captura de pantalla del proyecto',
