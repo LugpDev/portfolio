@@ -109,7 +109,7 @@ export const projects: Project[] = [
       },
     },
     techStack: ['Astro', 'React', 'Tailwindcss', 'TypeScript'],
-    url: 'https://pasarirpi.com',
+    url: 'https://pasari-portafolio.netlify.app/',
   },
   {
     title: 'Lugp.dev',
