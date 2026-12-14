@@ -1,8 +1,14 @@
-type ActiveLink = 'home' | 'education' | 'projects' | 'skillset';
+type ActiveLink =
+  | 'home'
+  | 'education'
+  | 'certifications'
+  | 'projects'
+  | 'skillset';
 
 // Section tops, listed in page order
 type Positions = {
   education: number;
+  certifications: number;
   projects: number;
   skillset: number;
 };

@@ -14,6 +14,7 @@ export const ui = {
     'intro.navigation.projects': 'Projects',
     'intro.navigation.skillset': 'Skillset',
     'intro.navigation.education': 'Education',
+    'intro.navigation.certifications': 'Certifications',
     'intro.languageSwitchAlt': 'England flag',
 
     'about.description':
@@ -31,6 +32,9 @@ export const ui = {
     'education.bs.2': '2025 - 2029 (Expected)',
     'education.highschool.1': 'Highschool',
     'education.highschool.2': '2022 - 2025',
+
+    'certifications.sfc.date': 'Dec 2026',
+    'certifications.pcep.date': 'Oct 2025',
   },
   es: {
     'metadata.ogImgAlt': 'Captura de pantalla de mi asombroso portafolio.',
@@ -39,6 +43,7 @@ export const ui = {
     'intro.navigation.projects': 'Proyectos',
     'intro.navigation.skillset': 'Habilidades',
     'intro.navigation.education': 'Educación',
+    'intro.navigation.certifications': 'Certificaciones',
     'intro.languageSwitchAlt': 'bandera de España',
 
     'about.description':
@@ -56,5 +61,8 @@ export const ui = {
     'education.bs.2': '2025 - 2029 (Esperado)',
     'education.highschool.1': 'Preparatoria',
     'education.highschool.2': '2022 - 2025',
+
+    'certifications.sfc.date': 'Dic 2026',
+    'certifications.pcep.date': 'Oct 2025',
   },
 } as const;

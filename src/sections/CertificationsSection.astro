@@ -1,0 +1,26 @@
+---
+import Subtitle from '@/components/Subtitle.astro';
+import { getLangFromUrl, useTranslations } from '@/i18n/utils';
+
+const lang = getLangFromUrl(Astro.url);
+const t = useTranslations(lang);
+---
+
+<section class='mt-[40px]' id='certifications'>
+  <Subtitle>
+    {t('intro.navigation.certifications')}
+  </Subtitle>
+
+  <ul class='flex flex-col gap-2.5 text-pretty'>
+    <li>
+      <b>Scrum Fundamentals Certified (SFC)</b> | SCRUMstudy | {
+        t('certifications.sfc.date')
+      }
+    </li>
+    <li>
+      <b>PCEP – Certified Entry-Level Python Programmer</b> | Python Institute | {
+        t('certifications.pcep.date')
+      }
+    </li>
+  </ul>
+</section>
