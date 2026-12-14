@@ -13,8 +13,8 @@ import '@/styles/navbar.css';
       <a href='#home' class='nav-item'>{t('intro.navigation.about')}</a>
     </li>
     <li>
-      <a href='#skillset' class='nav-item'>
-        {t('intro.navigation.skillset')}
+      <a href='#education' class='nav-item'>
+        {t('intro.navigation.education')}
       </a>
     </li>
     <li>
@@ -23,8 +23,8 @@ import '@/styles/navbar.css';
       </a>
     </li>
     <li>
-      <a href='#education' class='nav-item'>
-        {t('intro.navigation.education')}
+      <a href='#skillset' class='nav-item'>
+        {t('intro.navigation.skillset')}
       </a>
     </li>
   </ul>
@@ -40,18 +40,20 @@ import '@/styles/navbar.css';
       const links = this.querySelectorAll('a');
 
       const changeActiveLink = () => {
-        const projectsElement = document.getElementById('projects');
-        const skillsetElement = document.getElementById('skillset');
+        const sectionTop = (id: string) => {
+          const element = document.getElementById(id);
+          if (!element) return Infinity;
 
-        if (!projectsElement || !skillsetElement) return;
-
-        const projectsPosition = projectsElement.getBoundingClientRect().top;
-        const skillsetPosition = skillsetElement.getBoundingClientRect().top;
+          return (
+            document.documentElement.scrollTop +
+            element.getBoundingClientRect().top
+          );
+        };
 
         const positions = {
-          home: 0,
-          projects: document.documentElement.scrollTop + projectsPosition,
-          skillset: document.documentElement.scrollTop + skillsetPosition,
+          education: sectionTop('education'),
+          projects: sectionTop('projects'),
+          skillset: sectionTop('skillset'),
         };
 
         const activeLink = checkActiveLink(positions);
