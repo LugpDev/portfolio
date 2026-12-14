@@ -4,7 +4,6 @@ import flowaterImage from '@images/projects/flowater.jpeg';
 import vasiImage from '@images/projects/vasi.jpg';
 import pasariImage from '@images/projects/pasari.png';
 import lugpdevImage from '@images/projects/lugpdev.png';
-import nextflixImage from '@images/projects/nextflix.png';
 
 export interface Project {
   title: string;
@@ -141,37 +140,5 @@ export const projects: Project[] = [
     },
     techStack: ['Astro', 'TypeScript', 'Tailwindcss', 'Cypress'],
     url: 'https://www.lugp.dev',
-  },
-  {
-    title: 'Nextflix',
-    image: nextflixImage,
-    description: {
-      en: {
-        mainText:
-          'I developed a functional Netflix clone focused on authentication, API consumption and streaming platform structure.',
-        bullets: [
-          'Authentication and protected routes with NextAuth.js and middleware',
-          'Internationalization (ES/EN) with dynamic routes',
-          'Integration with TMDB API for dynamic content',
-          'Subscription system with multiple plans',
-          'Form validation with Formik and Yup',
-          'Interface built with Shadcn UI and Tailwind CSS',
-        ],
-      },
-      es: {
-        mainText:
-          'Desarrollé un clon funcional de Netflix enfocado en autenticación, consumo de APIs y estructura de una plataforma de streaming',
-        bullets: [
-          'Autenticación y rutas protegidas con NextAuth.js y middleware',
-          'Internacionalización (ES/EN) con rutas dinámicas',
-          'Integración con TMDB API para contenido dinámico',
-          'Sistema de suscripción con múltiples planes',
-          'Validación de formularios con Formik y Yup',
-          'Interfaz construida con Shadcn UI y Tailwind CSS',
-        ],
-      },
-    },
-    techStack: ['Nextjs', 'Prisma', 'Tailwind', 'Typescript'],
-    url: 'https://nextflix-lugpdev.vercel.app/en/landing',
   },
 ];
