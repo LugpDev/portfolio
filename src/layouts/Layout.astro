@@ -11,7 +11,7 @@ import '@fontsource/poppins/900.css';
 
 import '@fontsource-variable/playfair-display';
 
-import { getLangFromUrl, useTranslations } from '@/i18n/utils';
+import { getLangFromUrl, useTranslations, withBase } from '@/i18n/utils';
 import '@/styles/main.css';
 
 const lang = getLangFromUrl(Astro.url);
@@ -26,10 +26,10 @@ const t = useTranslations(lang);
     <meta name='generator' content={Astro.generator} />
     <meta name='robots' content='index, follow' />
     <meta name='description' content={t('about.description') as string} />
-    <meta property='og:image' content='/images/screenshot.png' />
+    <meta property='og:image' content={new URL(withBase('/images/screenshot.png'), Astro.site).href} />
     <meta property='og:image:alt' content={t('metadata.ogImgAlt') as string} />
 
-    <link rel='shortcut icon' href='/logo.svg' type='image/x-icon' />
+    <link rel='shortcut icon' href={withBase('/logo.svg')} type='image/x-icon' />
     <link rel='alternate' hreflang='es' href='https://luiscerv.tech/es' />
     <link rel='alternate' hreflang='en' href='https://luiscerv.tech/' />
 

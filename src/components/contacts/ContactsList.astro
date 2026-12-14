@@ -3,10 +3,10 @@ import { FaGithub, FaLinkedin } from 'react-icons/fa';
 import { FaFileArrowDown } from 'react-icons/fa6';
 
 import ContactItem from './ContactItem.astro';
-import { getLangFromUrl } from '@/i18n/utils';
+import { getLangFromUrl, withBase } from '@/i18n/utils';
 
 const lang = getLangFromUrl(Astro.url);
-const cv = lang === 'es' ? '/files/cv-es.pdf' : '/files/cv-en.pdf';
+const cv = withBase(`/files/cv-${lang}.pdf`);
 ---
 
 <ul class='flex items-center gap-7 mt-10 mb-14'>
