@@ -1,5 +1,6 @@
 import type { ImageMetadata } from 'astro';
 
+import flowaterImage from '@images/projects/flowater.jpeg';
 import vasiImage from '@images/projects/vasi.png';
 import pasariImage from '@images/projects/pasari.png';
 import lugpdevImage from '@images/projects/lugpdev.png';
@@ -22,6 +23,32 @@ type Description = {
 };
 
 export const projects: Project[] = [
+  {
+    title: 'Flowater',
+    image: flowaterImage,
+    description: {
+      en: {
+        mainText:
+          'IoT system to detect leaks and open faucets at home. Sensors connected to an ESP32 measure water flow and a web app shows live consumption, history and alerts. 2nd place at Expoingeniería 2026, Cyber category. I was responsible for the backend.',
+        bullets: [
+          'ESP32 telemetry ingestion via MQTT and storage in MySQL',
+          'REST API for consumption and flow, documented with Swagger/OpenAPI',
+          'Leak and open-faucet detection with a rule-based system, and live alerts via WebSocket',
+        ],
+      },
+      es: {
+        mainText:
+          'Sistema IoT para detectar fugas y llaves abiertas en casa. Sensores conectados a un ESP32 miden el flujo de agua y una app web muestra el consumo en vivo, el historial y las alertas. 2.º lugar en Expoingeniería 2026, categoría Cyber. Fui responsable del backend.',
+        bullets: [
+          'Ingesta de telemetría del ESP32 por MQTT y almacenamiento en MySQL',
+          'API REST de consumo y flujo, documentada con Swagger/OpenAPI',
+          'Detección de fugas y llaves abiertas con un sistema de reglas, y alertas en vivo por WebSocket',
+        ],
+      },
+    },
+    techStack: ['Node.js', 'TypeScript', 'Express', 'MySQL'],
+    url: 'https://github.com/FlowaterMX/flowater-backend',
+  },
   {
     title: 'VASI',
     image: vasiImage,
