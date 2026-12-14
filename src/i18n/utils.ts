@@ -1,13 +1,7 @@
 import { ui, defaultLang, showDefaultLang } from './ui';
 
-const base = import.meta.env.BASE_URL.replace(/\/$/, '');
-
-export function withBase(path: string) {
-  return `${base}${path}`;
-}
-
 export function getLangFromUrl(url: URL) {
-  const [, lang] = url.pathname.slice(base.length).split('/');
+  const [, lang] = url.pathname.split('/');
   if (lang in ui) return lang as keyof typeof ui;
   return defaultLang;
 }
